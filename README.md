@@ -5,14 +5,14 @@ A comprehensive AI-powered market research agent designed for **Startek**, a lea
 
 ## Features
 
-✅ **Web Search** - Access real-time market data and trends
-✅ **Competitive Analysis** - Monitor competitors and market positioning
-✅ **Market Opportunity Analysis** - Identify growth opportunities
-✅ **Trend Identification** - Spot emerging market trends
-✅ **Report Generation** - Create professional Markdown and PDF market research reports
-✅ **Visual Statistics** - Add sourced bar charts and a research-process flowchart to PDF reports when numeric evidence is available
-✅ **Conversational Interface** - Natural language interaction
-✅ **Memory Management** - Context-aware conversations
+**Web Search** - Access real-time market data and trends
+**Competitive Analysis** - Monitor competitors and market positioning
+**Market Opportunity Analysis** - Identify growth opportunities
+**Trend Identification** - Spot emerging market trends
+**Report Generation** - Create professional Markdown and PDF market research reports
+**Visual Statistics** - Add sourced bar charts and a research-process flowchart to PDF reports when numeric evidence is available
+**Conversational Interface** - Natural language interaction
+**Memory Management** - Context-aware conversations
 
 ## Project Structure
 
