@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startek Market Research AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav-shell">
+            <a class="brand" href="/">Startek <span>Research AI</span></a>
+            <a class="nav-link" href="#research">Start research</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="hero">
+            <p class="eyebrow">Market intelligence, refined.</p>
+            <h1>Research any market.<br /><span>See the opportunity.</span></h1>
+            <p class="hero-copy">Turn a focused business question into a live, AI-assisted market research report with trends, competition, risks, and strategic recommendations.</p>
+            <a class="hero-action" href="#research">Explore your market <span aria-hidden="true">&rarr;</span></a>
+        </section>
+
+        <section class="search-panel" id="research">
+            <div class="section-heading">
+                <p class="eyebrow">Start a report</p>
+                <h2>What do you want to understand?</h2>
+                <p>Ask about any industry, geography, timeframe, or strategic decision.</p>
+            </div>
+            <form class="query-form" method="POST" action="/">
+                <label class="sr-only" for="query">Research question</label>
+                <textarea id="query" name="query" placeholder="Analyze the electric bike industry in India for 2026, including market size, leading brands, customer segments, risks, and opportunities for a new entrant." required>{{ query or '' }}</textarea>
+                <div class="form-footer">
+                    <p>Include a sector, region, and business objective for a stronger report.</p>
+                    <button type="submit">Generate report <span aria-hidden="true">&rarr;</span></button>
+                </div>
+            </form>
+        </section>
+
+        {% if result %}
+        <section class="output-panel">
+            <div class="output-header">
+                <div>
+                    <p class="eyebrow">Analysis complete</p>
+                    <h2>Research Output</h2>
+                    <p>Your live market intelligence report is ready for review.</p>
+                </div>
+                <div class="report-actions">
+                    {% if report_url %}
+                    <a class="report-link" href="{{ report_url }}" target="_blank">Open Markdown <span aria-hidden="true">&nearr;</span></a>
+                    {% endif %}
+                    {% if pdf_url %}
+                    <a class="pdf-link" href="{{ pdf_url }}" target="_blank">Download PDF <span aria-hidden="true">&darr;</span></a>
+                    {% endif %}
+                </div>
+            </div>
+            <pre>{{ result }}</pre>
+        </section>
+        {% endif %}
+    </main>
+
+    <footer>
+        <span>Startek Research </span>
+        <span>Live market intelligence </span>
+    </footer>
+</body>
+</html>
+    
